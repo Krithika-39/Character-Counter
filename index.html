@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>textarea</title>
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <!-- tailwind css -->
+    <link href="./src/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+  
+    
+</head>
+
+<body class="bg-gray-900 flex justify-center items-center min-h-screen">
+    <div class="bg-white p-8 rounded-lg shadow-lg w-96">
+        <form id="commentForm">
+            <label class="block mb-2 text-2xl text-amber-950">Message</label>
+
+            <textarea id="message" class="w-full border p-3 rounded h-32" maxlength="200"
+                placeholder="Type your message..."></textarea>
+
+            <p class="text-right text-sm text-gray-500">
+                <span id="count">0</span>/200
+            </p>
+            <p id="error" class="text-green-600 mt-2 hidden">Please enter a comment</p>
+            <p id="result" class="text-green-600  text-sm mt-3 hidden">Comments submitted</p>
+
+
+            <button type="button" onclick="clearText()"
+                class="bg-red-500 text-white px-4 py-2 rounded hover:bg-red-600">
+                Clear
+            </button>
+            <button type="submit" class="bg-red-500 text-white px-4 py-2 rounded hover:bg-red-600">
+                submit
+            </button>
+
+        </form>
+    </div>
+      <!-- js link -->
+      <script src="script.js"></script>
+    
+</body>
+
+</html>
